@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NBA France — Le Basketball au Sommet</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Ticker -->
+    <div class="ticker-bar">
+        <div class="ticker-track">
+            <span>🏀 LAL 118 – GSW 112 · FINAL</span>
+            <span>🏀 BOS 105 – MIA 99 · FINAL</span>
+            <span>🏀 DEN 121 – PHX 110 · FINAL</span>
+            <span>🏀 MIL 89 – CHI 95 · FINAL</span>
+            <span>🏀 OKC 130 – DAL 115 · FINAL</span>
+            <span>🏀 NYK 102 – PHI 98 · FINAL</span>
+            <span>🏀 LAL 118 – GSW 112 · FINAL</span>
+            <span>🏀 BOS 105 – MIA 99 · FINAL</span>
+            <span>🏀 DEN 121 – PHX 110 · FINAL</span>
+            <span>🏀 MIL 89 – CHI 95 · FINAL</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-inner container">
+            <div class="logo">
+                <svg class="nba-logo" viewBox="0 0 60 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <ellipse cx="30" cy="40" rx="28" ry="38" fill="#c8102e"/>
+                    <path d="M30 2 C10 2 2 20 2 40 C2 60 10 78 30 78" fill="#1d428a"/>
+                    <path d="M20 10 Q30 40 20 70" stroke="white" stroke-width="2" fill="none"/>
+                    <path d="M40 10 Q30 40 40 70" stroke="white" stroke-width="2" fill="none"/>
+                </svg>
+                <span class="logo-text">NBA<span class="logo-fr">France</span></span>
+            </div>
+            <nav class="main-nav">
+                <a href="#scores">Scores</a>
+                <a href="#classement">Classement</a>
+                <a href="#equipes">Équipes</a>
+                <a href="#joueurs">Joueurs</a>
+                <a href="#actualites">Actualités</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn-watch">▶ En Direct</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <div class="hero-badge">Match de la Semaine</div>
+            <h1 class="hero-title">Los Angeles Lakers<br><span class="vs">VS</span><br>Golden State Warriors</h1>
+            <p class="hero-meta">Crypto.com Arena · Los Angeles · 21h30 EST</p>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="stat-val">34.2</span>
+                    <span class="stat-lbl">PPG LeBron</span>
+                </div>
+                <div class="hero-divider"></div>
+                <div class="hero-stat">
+                    <span class="stat-val">29.4</span>
+                    <span class="stat-lbl">PPG Curry</span>
+                </div>
+                <div class="hero-divider"></div>
+                <div class="hero-stat">
+                    <span class="stat-val">G5</span>
+                    <span class="stat-lbl">Playoffs</span>
+                </div>
+            </div>
+            <button class="btn-primary">Regarder Maintenant</button>
+        </div>
+    </section>
+
+    <!-- Scoreboard -->
+    <section id="scores" class="section scoreboard-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Scores du Jour</h2>
+                <span class="section-date">Vendredi 2 Mai 2026</span>
+            </div>
+            <div class="scoreboard-grid">
+                <div class="score-card">
+                    <div class="score-status final">FINAL</div>
+                    <div class="score-teams">
+                        <div class="score-team">
+                            <div class="team-logo lal">LAL</div>
+                            <span class="team-name">Lakers</span>
+                            <span class="score-pts win">118</span>
+                        </div>
+                        <div class="score-team">
+                            <div class="team-logo gsw">GSW</div>
+                            <span class="team-name">Warriors</span>
+                            <span class="score-pts">112</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="score-card">
+                    <div class="score-status final">FINAL</div>
+                    <div class="score-teams">
+                        <div class="score-team">
+                            <div class="team-logo bos">BOS</div>
+                            <span class="team-name">Celtics</span>
+                            <span class="score-pts win">105</span>
+                        </div>
+                        <div class="score-team">
+                            <div class="team-logo mia">MIA</div>
+                            <span class="team-name">Heat</span>
+                            <span class="score-pts">99</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="score-card live">
+                    <div class="score-status live-badge">● EN DIRECT Q3 8:42</div>
+                    <div class="score-teams">
+                        <div class="score-team">
+                            <div class="team-logo den">DEN</div>
+                            <span class="team-name">Nuggets</span>
+                            <span class="score-pts win">78</span>
+                        </div>
+                        <div class="score-team">
+                            <div class="team-logo okc">OKC</div>
+                            <span class="team-name">Thunder</span>
+                            <span class="score-pts">71</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="score-card upcoming">
+                    <div class="score-status upcoming-badge">CE SOIR · 21h00</div>
+                    <div class="score-teams">
+                        <div class="score-team">
+                            <div class="team-logo nyk">NYK</div>
+                            <span class="team-name">Knicks</span>
+                            <span class="score-pts dash">—</span>
+                        </div>
+                        <div class="score-team">
+                            <div class="team-logo phi">PHI</div>
+                            <span class="team-name">76ers</span>
+                            <span class="score-pts dash">—</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Classement -->
+    <section id="classement" class="section standings-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Classement NBA</h2>
+                <div class="conference-tabs">
+                    <button class="tab active" onclick="switchConf('est')">Est</button>
+                    <button class="tab" onclick="switchConf('ouest')">Ouest</button>
+                </div>
+            </div>
+            <div class="standings-table" id="standings-est">
+                <div class="standings-head">
+                    <span>#</span>
+                    <span>Équipe</span>
+                    <span>V</span>
+                    <span>D</span>
+                    <span>%</span>
+                    <span>GB</span>
+                    <span>FORM</span>
+                </div>
+                <div class="standings-row playoff">
+                    <span class="rank">1</span>
+                    <span class="team-cell"><div class="team-dot bos"></div>Boston Celtics</span>
+                    <span>62</span><span>20</span><span>.756</span><span>—</span>
+                    <span class="form"><i class="w">V</i><i class="w">V</i><i class="l">D</i><i class="w">V</i><i class="w">V</i></span>
+                </div>
+                <div class="standings-row playoff">
+                    <span class="rank">2</span>
+                    <span class="team-cell"><div class="team-dot nyk"></div>New York Knicks</span>
+                    <span>55</span><span>27</span><span>.671</span><span>7</span>
+                    <span class="form"><i class="w">V</i><i class="l">D</i><i class="w">V</i><i class="w">V</i><i class="l">D</i></span>
+                </div>
+                <div class="standings-row playoff">
+                    <span class="rank">3</span>
+                    <span class="team-cell"><div class="team-dot mia"></div>Miami Heat</span>
+                    <span>52</span><span>30</span><span>.634</span><span>10</span>
+                    <span class="form"><i class="l">D</i><i class="w">V</i><i class="w">V</i><i class="l">D</i><i class="w">V</i></span>
+                </div>
+                <div class="standings-row playoff">
+                    <span class="rank">4</span>
+                    <span class="team-cell"><div class="team-dot phi"></div>Philadelphia 76ers</span>
+                    <span>50</span><span>32</span><span>.610</span><span>12</span>
+                    <span class="form"><i class="w">V</i><i class="w">V</i><i class="l">D</i><i class="l">D</i><i class="w">V</i></span>
+                </div>
+                <div class="standings-row">
+                    <span class="rank">5</span>
+                    <span class="team-cell"><div class="team-dot chi"></div>Chicago Bulls</span>
+                    <span>43</span><span>39</span><span>.524</span><span>19</span>
+                    <span class="form"><i class="l">D</i><i class="l">D</i><i class="l">D</i><i class="w">V</i><i class="w">V</i></span>
+                </div>
+                <div class="standings-row">
+                    <span class="rank">6</span>
+                    <span class="team-cell"><div class="team-dot mil"></div>Milwaukee Bucks</span>
+                    <span>42</span><span>40</span><span>.512</span><span>20</span>
+                    <span class="form"><i class="w">V</i><i class="l">D</i><i class="l">D</i><i class="l">D</i><i class="w">V</i></span>
+                </div>
+                <div class="standings-row bubble">
+                    <span class="rank">7</span>
+                    <span class="team-cell"><div class="team-dot atl"></div>Atlanta Hawks</span>
+                    <span>38</span><span>44</span><span>.463</span><span>24</span>
+                    <span class="form"><i class="l">D</i><i class="w">V</i><i class="l">D</i><i class="l">D</i><i class="l">D</i></span>
+                </div>
+                <div class="standings-row bubble">
+                    <span class="rank">8</span>
+                    <span class="team-cell"><div class="team-dot cle"></div>Cleveland Cavaliers</span>
+                    <span>36</span><span>46</span><span>.439</span><span>26</span>
+                    <span class="form"><i class="w">V</i><i class="l">D</i><i class="l">D</i><i class="w">V</i><i class="l">D</i></span>
+                </div>
+            </div>
+            <div class="standings-table hidden" id="standings-ouest">
+                <div class="standings-head">
+                    <span>#</span>
+                    <span>Équipe</span>
+                    <span>V</span>
+                    <span>D</span>
+                    <span>%</span>
+                    <span>GB</span>
+                    <span>FORM</span>
+                </div>
+                <div class="standings-row playoff">
+                    <span class="rank">1</span>
+                    <span class="team-cell"><div class="team-dot okc"></div>Oklahoma City Thunder</span>
+                    <span>65</span><span>17</span><span>.793</span><span>—</span>
+                    <span class="form"><i class="w">V</i><i class="w">V</i><i class="w">V</i><i class="w">V</i><i class="l">D</i></span>
+                </div>
+                <div class="standings-row playoff">
+                    <span class="rank">2</span>
+                    <span class="team-cell"><div class="team-dot den"></div>Denver Nuggets</span>
+                    <span>57</span><span>25</span><span>.695</span><span>8</span>
+                    <span class="form"><i class="w">V</i><i class="w">V</i><i class="l">D</i><i class="w">V</i><i class="w">V</i></span>
+                </div>
+                <div class="standings-row playoff">
+                    <span class="rank">3</span>
+                    <span class="team-cell"><div class="team-dot lal"></div>Los Angeles Lakers</span>
+                    <span>53</span><span>29</span><span>.646</span><span>12</span>
+                    <span class="form"><i class="l">D</i><i class="w">V</i><i class="w">V</i><i class="w">V</i><i class="w">V</i></span>
+                </div>
+                <div class="standings-row playoff">
+                    <span class="rank">4</span>
+                    <span class="team-cell"><div class="team-dot gsw"></div>Golden State Warriors</span>
+                    <span>48</span><span>34</span><span>.585</span><span>17</span>
+                    <span class="form"><i class="w">V</i><i class="l">D</i><i class="w">V</i><i class="l">D</i><i class="w">V</i></span>
+                </div>
+                <div class="standings-row">
+                    <span class="rank">5</span>
+                    <span class="team-cell"><div class="team-dot phx"></div>Phoenix Suns</span>
+                    <span>44</span><span>38</span><span>.537</span><span>21</span>
+                    <span class="form"><i class="l">D</i><i class="l">D</i><i class="w">V</i><i class="w">V</i><i class="l">D</i></span>
+                </div>
+                <div class="standings-row">
+                    <span class="rank">6</span>
+                    <span class="team-cell"><div class="team-dot dal"></div>Dallas Mavericks</span>
+                    <span>41</span><span>41</span><span>.500</span><span>24</span>
+                    <span class="form"><i class="w">V</i><i class="l">D</i><i class="l">D</i><i class="l">D</i><i class="w">V</i></span>
+                </div>
+                <div class="standings-row bubble">
+                    <span class="rank">7</span>
+                    <span class="team-cell"><div class="team-dot lac"></div>LA Clippers</span>
+                    <span>39</span><span>43</span><span>.476</span><span>26</span>
+                    <span class="form"><i class="l">D</i><i class="w">V</i><i class="l">D</i><i class="w">V</i><i class="l">D</i></span>
+                </div>
+                <div class="standings-row bubble">
+                    <span class="rank">8</span>
+                    <span class="team-cell"><div class="team-dot sac"></div>Sacramento Kings</span>
+                    <span>37</span><span>45</span><span>.451</span><span>28</span>
+                    <span class="form"><i class="w">V</i><i class="l">D</i><i class="l">D</i><i class="l">D</i><i class="l">D</i></span>
+                </div>
+            </div>
+            <div class="standings-legend">
+                <span class="legend-playoff">■ Playoffs assurés</span>
+                <span class="legend-bubble">■ Play-in</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Joueurs -->
+    <section id="joueurs" class="section players-section">
+        <div class="container">
+            <h2 class="section-title">Stars de la Saison</h2>
+            <div class="players-grid">
+                <div class="player-card">
+                    <div class="player-avatar lal-bg">
+                        <svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+                            <ellipse cx="50" cy="40" rx="22" ry="25" fill="#f4c678"/>
+                            <rect x="20" y="65" width="60" height="55" rx="8" fill="#552583"/>
+                            <text x="50" y="45" text-anchor="middle" font-size="8" fill="#1a1a1a" font-weight="bold"></text>
+                        </svg>
+                    </div>
+                    <div class="player-info">
+                        <div class="player-number">#23</div>
+                        <h3 class="player-name">LeBron James</h3>
+                        <div class="player-team">Los Angeles Lakers · PF</div>
+                        <div class="player-stats-row">
+                            <div class="pstat"><span class="pval">34.2</span><span class="plbl">PPG</span></div>
+                            <div class="pstat"><span class="pval">8.1</span><span class="plbl">RPG</span></div>
+                            <div class="pstat"><span class="pval">9.4</span><span class="plbl">APG</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="player-card featured">
+                    <div class="player-badge">MVP Saison</div>
+                    <div class="player-avatar okc-bg">
+                        <svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+                            <ellipse cx="50" cy="40" rx="22" ry="25" fill="#d4956a"/>
+                            <rect x="20" y="65" width="60" height="55" rx="8" fill="#007AC1"/>
+                        </svg>
+                    </div>
+                    <div class="player-info">
+                        <div class="player-number">#2</div>
+                        <h3 class="player-name">Shai Gilgeous-Alexander</h3>
+                        <div class="player-team">OKC Thunder · SG</div>
+                        <div class="player-stats-row">
+                            <div class="pstat"><span class="pval">32.7</span><span class="plbl">PPG</span></div>
+                            <div class="pstat"><span class="pval">5.5</span><span class="plbl">RPG</span></div>
+                            <div class="pstat"><span class="pval">6.3</span><span class="plbl">APG</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="player-card">
+                    <div class="player-avatar gsw-bg">
+                        <svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+                            <ellipse cx="50" cy="40" rx="22" ry="25" fill="#f0c080"/>
+                            <rect x="20" y="65" width="60" height="55" rx="8" fill="#1D428A"/>
+                        </svg>
+                    </div>
+                    <div class="player-info">
+                        <div class="player-number">#30</div>
+                        <h3 class="player-name">Stephen Curry</h3>
+                        <div class="player-team">Golden State Warriors · PG</div>
+                        <div class="player-stats-row">
+                            <div class="pstat"><span class="pval">29.4</span><span class="plbl">PPG</span></div>
+                            <div class="pstat"><span class="pval">4.6</span><span class="plbl">RPG</span></div>
+                            <div class="pstat"><span class="pval">6.9</span><span class="plbl">APG</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="player-card">
+                    <div class="player-avatar bos-bg">
+                        <svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+                            <ellipse cx="50" cy="40" rx="22" ry="25" fill="#c8a074"/>
+                            <rect x="20" y="65" width="60" height="55" rx="8" fill="#007A33"/>
+                        </svg>
+                    </div>
+                    <div class="player-info">
+                        <div class="player-number">#0</div>
+                        <h3 class="player-name">Jayson Tatum</h3>
+                        <div class="player-team">Boston Celtics · SF</div>
+                        <div class="player-stats-row">
+                            <div class="pstat"><span class="pval">27.8</span><span class="plbl">PPG</span></div>
+                            <div class="pstat"><span class="pval">8.8</span><span class="plbl">RPG</span></div>
+                            <div class="pstat"><span class="pval">5.1</span><span class="plbl">APG</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Actualités -->
+    <section id="actualites" class="section news-section">
+        <div class="container">
+            <h2 class="section-title">Dernières Actualités</h2>
+            <div class="news-grid">
+                <article class="news-card featured-news">
+                    <div class="news-img news-img-1"></div>
+                    <div class="news-body">
+                        <div class="news-tag">Playoffs</div>
+                        <h3>LeBron James réalise un triple-double historique et propulse les Lakers en demi-finale</h3>
+                        <p>Avec 38 points, 11 rebonds et 12 passes décisives, LeBron James a livré une performance légendaire pour éliminer les Warriors au Game 6.</p>
+                        <div class="news-footer">
+                            <span class="news-author">NBA France Rédaction</span>
+                            <span class="news-time">Il y a 2 heures</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-img news-img-2"></div>
+                    <div class="news-body">
+                        <div class="news-tag">MVP</div>
+                        <h3>SGA remporte le trophée MVP à l'unanimité</h3>
+                        <p>Shai Gilgeous-Alexander devient le deuxième joueur d'OKC à recevoir ce trophée après Kevin Durant en 2014.</p>
+                        <div class="news-footer">
+                            <span class="news-time">Il y a 5 heures</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-img news-img-3"></div>
+                    <div class="news-body">
+                        <div class="news-tag">Draft</div>
+                        <h3>La Draft NBA 2026 s'annonce comme la plus talentueuse depuis 2003</h3>
+                        <p>Plusieurs prospects d'exception se disputent la première place de la Draft qui aura lieu en juin.</p>
+                        <div class="news-footer">
+                            <span class="news-time">Il y a 8 heures</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-img news-img-4"></div>
+                    <div class="news-body">
+                        <div class="news-tag">Transfert</div>
+                        <h3>Rumeur : Victor Wembanyama viserait un transfert aux Lakers cet été</h3>
+                        <p>Selon des sources proches du dossier, le phénomène français envisagerait un départ de San Antonio.</p>
+                        <div class="news-footer">
+                            <span class="news-time">Il y a 12 heures</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Équipes -->
+    <section id="equipes" class="section teams-section">
+        <div class="container">
+            <h2 class="section-title">Les 30 Franchises</h2>
+            <div class="teams-grid">
+                <div class="team-chip lal">LAL</div>
+                <div class="team-chip gsw">GSW</div>
+                <div class="team-chip bos">BOS</div>
+                <div class="team-chip okc">OKC</div>
+                <div class="team-chip mia">MIA</div>
+                <div class="team-chip nyk">NYK</div>
+                <div class="team-chip den">DEN</div>
+                <div class="team-chip phi">PHI</div>
+                <div class="team-chip mil">MIL</div>
+                <div class="team-chip dal">DAL</div>
+                <div class="team-chip chi">CHI</div>
+                <div class="team-chip phx">PHX</div>
+                <div class="team-chip cle">CLE</div>
+                <div class="team-chip sac">SAC</div>
+                <div class="team-chip atl">ATL</div>
+                <div class="team-chip lac">LAC</div>
+                <div class="team-chip tor">TOR</div>
+                <div class="team-chip ind">IND</div>
+                <div class="team-chip mem">MEM</div>
+                <div class="team-chip nor">NOR</div>
+                <div class="team-chip cha">CHA</div>
+                <div class="team-chip was">WAS</div>
+                <div class="team-chip min">MIN</div>
+                <div class="team-chip uta">UTA</div>
+                <div class="team-chip por">POR</div>
+                <div class="team-chip det">DET</div>
+                <div class="team-chip hou">HOU</div>
+                <div class="team-chip sas">SAS</div>
+                <div class="team-chip orl">ORL</div>
+                <div class="team-chip bkn">BKN</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="logo-text">NBA<span class="logo-fr">France</span></span>
+                <p>Le basketball de haut niveau, en français.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <a href="#">Scores</a>
+                    <a href="#">Classement</a>
+                    <a href="#">Équipes</a>
+                    <a href="#">Joueurs</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Médias</h4>
+                    <a href="#">Vidéos</a>
+                    <a href="#">Highlights</a>
+                    <a href="#">Podcasts</a>
+                    <a href="#">Photos</a>
+                </div>
+                <div class="footer-col">
+                    <h4>À propos</h4>
+                    <a href="#">Contact</a>
+                    <a href="#">Mentions légales</a>
+                    <a href="#">CGU</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 NBA France · Site non officiel · Tous droits réservés</span>
+        </div>
+    </footer>
+
+    <script>
+        function switchConf(conf) {
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+            event.target.classList.add('active');
+            document.getElementById('standings-est').classList.toggle('hidden', conf !== 'est');
+            document.getElementById('standings-ouest').classList.toggle('hidden', conf !== 'ouest');
+        }
+
+        // Animate score numbers
+        document.querySelectorAll('.score-pts').forEach(el => {
+            if (!el.classList.contains('dash')) {
+                const target = parseInt(el.textContent);
+                let current = 0;
+                const step = Math.ceil(target / 40);
+                const timer = setInterval(() => {
+                    current = Math.min(current + step, target);
+                    el.textContent = current;
+                    if (current >= target) clearInterval(timer);
+                }, 30);
+            }
+        });
+
+        // Live badge pulse is done via CSS animation
+    </script>
+</body>
+</html>
